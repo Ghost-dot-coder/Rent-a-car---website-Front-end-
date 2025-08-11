@@ -1,0 +1,180 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+.logo {
+  width: 5rem;
+}
+.items {
+  padding-left: 2rem;
+  font-weight: 700;
+  transition: all 150ms;
+  scale: initial;
+}
+.items:hover {
+  text-decoration: underline 0.2rem;
+  scale: 1.1;
+}
+.parellax {
+  min-height: 100vh;
+  height: auto;
+  overflow: visible;
+  background-attachment: fixed;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.def-head {
+  color: rgba(255, 255, 255, 0.354);
+  font-weight: 700;
+  font-size: 8rem;
+}
+
+.div-test {
+  display: flex;
+  background-color: rgba(255, 255, 255, 0.516);
+  padding: 1rem;
+  border-radius: 10px;
+  width: 50%;
+}
+.cars {
+  width: 20rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 5px;
+}
+
+.cars img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.cars img:first-child {
+  grid-row: span 2;
+}
+.head-text {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.test-head {
+  text-align: center;
+  font-weight: 700;
+  font-family: "Eagle Lake", serif;
+}
+.desc-head {
+  text-align: justify;
+  font-size: large;
+  font-weight: 500;
+}
+.test-drive {
+  font-size: large;
+  font-weight: 500;
+  padding: 1rem;
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 0.5);
+  color: brown;
+  transition: all 150ms;
+  border: solid black 0.1rem;
+}
+.test-drive:hover {
+  backdrop-filter: blur(5px);
+  background-color: rgba(0, 0, 0, 0.422);
+  color: white;
+  border: solid white 0.1rem;
+}
+#Contact {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+@media (max-width: 992px) {
+  .def-head {
+    font-size: 5rem;
+    text-align: center;
+  }
+
+  .div-test {
+    width: 90%;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .parellax {
+    background-attachment: scroll;
+  }
+
+  .cars {
+    width: 100%;
+    max-width: 25rem;
+    margin-bottom: 1rem;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto;
+  }
+
+  .cars img:first-child {
+    grid-row: span 2;
+  }
+}
+
+@media (max-width: 768px) {
+  .def-head {
+    font-size: 3.5rem;
+  }
+  .parellax {
+    background-attachment: scroll;
+  }
+  .cars {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+  }
+
+  .cars img:first-child {
+    grid-row: auto;
+  }
+
+  .cars img {
+    height: auto;
+  }
+
+  .desc-head {
+    font-size: medium;
+  }
+
+  .test-drive {
+    font-size: medium;
+    padding: 0.8rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .logo {
+    width: 4rem;
+  }
+
+  .items {
+    padding-left: 0;
+  }
+  .parellax {
+    background-attachment: scroll;
+  }
+  .def-head {
+    font-size: 2.5rem;
+  }
+
+  .desc-head {
+    padding: 1rem;
+    font-size: small;
+  }
+}
